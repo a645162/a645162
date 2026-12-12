@@ -178,19 +178,110 @@
 ## 🧑‍💻 开发概览
 
 <!--START_SECTION:waka-->
+![Code Time](http://img.shields.io/badge/Code%20Time-4%2C035%20hrs%206%20mins-blue?style=flat)
 
-```txt
-From: 11 December 2025 - To: 11 December 2026
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-908%20hrs%2057%20mins-blue?style=flat)
 
-Total Time: 1,134 hrs 30 mins
+![Profile Views](http://img.shields.io/badge/Profile%20Views-3-blue?style=flat)
 
-C#                                 241 hrs 14 mins       🟩🟩🟩🟩🟩🟨⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜   21.26 %
-C++                                170 hrs 39 mins       🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜   15.04 %
-Python                             168 hrs 39 mins       🟩🟩🟩🟨⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜   14.87 %
-Markdown                           163 hrs 55 mins       🟩🟩🟩🟨⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜   14.45 %
-Other                              78 hrs 44 mins        🟩🟨⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜   06.94 %
+**🐱 My GitHub Data** 
+
+> 📦 1.1 MB Used in GitHub's Storage 
+ > 
+> 🏆 1,353 Contributions in the Year 2026
+ > 
+> 💼 Opted to Hire
+ > 
+> 📜 152 Public Repositories 
+ > 
+> 🔑 64 Private Repositories 
+ > 
+**I'm a Night 🦉** 
+
+```text
+🌞 Morning                987 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.75 % 
+🌆 Daytime                3574 commits        ██████████░░░░░░░░░░░░░░░   38.92 % 
+🌃 Evening                3383 commits        █████████░░░░░░░░░░░░░░░░   36.84 % 
+🌙 Night                  1239 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.49 % 
+```
+📅 **I'm Most Productive on Thursday** 
+
+```text
+Monday                   1172 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.76 % 
+Tuesday                  1376 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.98 % 
+Wednesday                1125 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.25 % 
+Thursday                 1624 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.68 % 
+Friday                   1290 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.05 % 
+Saturday                 1293 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.08 % 
+Sunday                   1303 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.19 % 
 ```
 
+
+📊 **This Week I Spent My Time On** 
+
+```text
+🕑︎ Time Zone: Asia/Shanghai
+
+💬 Programming Languages: 
+C#                       52 mins             █████████████░░░░░░░░░░░░   51.48 % 
+Other                    35 mins             █████████░░░░░░░░░░░░░░░░   34.56 % 
+YAML                     6 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.83 % 
+Python                   6 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.32 % 
+XML                      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.52 % 
+
+🔥 Editors: 
+VS Code                  1 hr 33 mins        ███████████████████████░░   92.07 % 
+OpenCode                 8 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   07.93 % 
+
+🐱‍💻 Projects: 
+SHYY                     40 mins             ██████████░░░░░░░░░░░░░░░   39.25 % 
+BEIM.UIMain              28 mins             ███████░░░░░░░░░░░░░░░░░░   28.10 % 
+BEIM.Inspect             15 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.69 % 
+BEIM.AlgorithmHost       8 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   08.22 % 
+BEIM.PLC.Simulator       6 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.32 % 
+
+💻 Operating System: 
+Windows                  1 hr 35 mins        ███████████████████████░░   93.68 % 
+Linux                    6 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.32 % 
+```
+
+🤖 **AI Coding This Week** 
+
+```text
+⏱ AI Coding Time: 8 mins (8.01%)
+
+✍️ 0 lines written by AI, 6 lines written by hand (0.0% AI-written)
+
+🔤 35,875 Input Tokens, 10,166 Output Tokens
+
+💵 $1.81 Estimated AI Cost This Week
+
+🧠 2 AI Sessions, 3 AI Prompts
+
+Vscode                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Opencode-Cli             0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+
+🔎 AI Coding Insights:
+🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
+📚 Verbose Prompter — average 11,376 characters per prompt
+🔁 Iterative Prompter — average 2 prompts per session
+🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
+```
+
+**I Mostly Code in Python** 
+
+```text
+Python                   53 repos            ██████████░░░░░░░░░░░░░░░   41.41 % 
+C++                      16 repos            ███░░░░░░░░░░░░░░░░░░░░░░   12.50 % 
+C#                       12 repos            ██░░░░░░░░░░░░░░░░░░░░░░░   09.38 % 
+TypeScript               6 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   04.69 % 
+Rust                     5 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   03.91 % 
+```
+
+
+
+
+ Last Updated on 12/12/2026 12:02:13 UTC
 <!--END_SECTION:waka-->
 
 ## 📊 年度语言分布
