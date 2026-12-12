@@ -178,92 +178,19 @@
 ## 🧑‍💻 开发概览
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-4%2C034%20hrs%2059%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-908%20hrs%2049%20mins-blue?style=flat)
+```txt
+From: 11 December 2025 - To: 11 December 2026
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-3-blue?style=flat)
+Total Time: 1,134 hrs 30 mins
 
-**🐱 My GitHub Data** 
-
-> 📦 1.1 MB Used in GitHub's Storage 
- > 
-> 🏆 1,340 Contributions in the Year 2026
- > 
-> 💼 Opted to Hire
- > 
-> 📜 152 Public Repositories 
- > 
-> 🔑 64 Private Repositories 
- > 
-**I'm a Night 🦉** 
-
-```text
-🌞 Morning                985 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.74 % 
-🌆 Daytime                3572 commits        ██████████░░░░░░░░░░░░░░░   38.95 % 
-🌃 Evening                3382 commits        █████████░░░░░░░░░░░░░░░░   36.88 % 
-🌙 Night                  1231 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.42 % 
-```
-📅 **I'm Most Productive on Thursday** 
-
-```text
-Monday                   1171 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.77 % 
-Tuesday                  1376 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.01 % 
-Wednesday                1125 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.27 % 
-Thursday                 1622 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.69 % 
-Friday                   1290 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.07 % 
-Saturday                 1285 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.01 % 
-Sunday                   1301 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.19 % 
+C#                                 241 hrs 14 mins       🟩🟩🟩🟩🟩🟨⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜   21.26 %
+C++                                170 hrs 39 mins       🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜   15.04 %
+Python                             168 hrs 39 mins       🟩🟩🟩🟨⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜   14.87 %
+Markdown                           163 hrs 55 mins       🟩🟩🟩🟨⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜   14.45 %
+Other                              78 hrs 44 mins        🟩🟨⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜   06.94 %
 ```
 
-
-📊 **This Week I Spent My Time On** 
-
-```text
-🕑︎ Time Zone: Asia/Shanghai
-
-💬 Programming Languages: 
-C#                       52 mins             ████████████░░░░░░░░░░░░░   46.48 % 
-Other                    32 mins             ███████░░░░░░░░░░░░░░░░░░   29.01 % 
-Python                   26 mins             ██████░░░░░░░░░░░░░░░░░░░   23.43 % 
-XML                      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.47 % 
-YAML                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.35 % 
-
-🔥 Editors: 
-VS Code                  1 hr 52 mins        █████████████████████████   100.00 % 
-
-🐱‍💻 Projects: 
-SHYY                     33 mins             ███████░░░░░░░░░░░░░░░░░░   29.27 % 
-BEIM.UIMain              28 mins             ██████░░░░░░░░░░░░░░░░░░░   25.37 % 
-BEIM.Inspect             15 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.16 % 
-BEIM.SwissKnife          14 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.46 % 
-BEIM.AlgorithmHost       8 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   07.42 % 
-
-💻 Operating System: 
-Windows                  1 hr 26 mins        ███████████████████░░░░░░   76.22 % 
-Linux                    26 mins             ██████░░░░░░░░░░░░░░░░░░░   23.78 % 
-```
-
-🤖 **AI Coding This Week** 
-
-```text
-No AI Coding Activity Tracked This Week
-```
-
-**I Mostly Code in Python** 
-
-```text
-Python                   54 repos            ███████████░░░░░░░░░░░░░░   42.19 % 
-C++                      16 repos            ███░░░░░░░░░░░░░░░░░░░░░░   12.50 % 
-C#                       12 repos            ██░░░░░░░░░░░░░░░░░░░░░░░   09.38 % 
-TypeScript               6 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   04.69 % 
-Rust                     5 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   03.91 % 
-```
-
-
-
-
- Last Updated on 11/12/2026 11:46:21 UTC
 <!--END_SECTION:waka-->
 
 ## 📊 年度语言分布
