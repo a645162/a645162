@@ -155,7 +155,6 @@
 - [v2.0.5](https://github.com/a645162/shmtu-cas-ocr-model/releases/tag/v2.0.5) · **shmtu-cas-ocr-model** · 2026-06-11
 - [v2.0.0](https://github.com/a645162/shmtu-cas-ocr-server/releases/tag/v2.0.0) · **shmtu-cas-ocr-server** · 2026-05-29
 - [v2.2.0](https://github.com/a645162/shmtu-auth/releases/tag/v2.2.0) · **shmtu-auth** · 2025-07-05
-- [v1.1.4](https://github.com/a645162/shmtu-cas-demo-android/releases/tag/v1.1.4) · **shmtu-cas-demo-android** · 2025-06-27
 <!--END_SECTION:releases-->
 
 ## 📝 近期动态
