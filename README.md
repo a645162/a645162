@@ -177,19 +177,114 @@
 ## 🧑‍💻 开发概览
 
 <!--START_SECTION:waka-->
+![Code Time](http://img.shields.io/badge/Code%20Time-4%2C041%20hrs%2035%20mins-blue?style=flat)
 
-```txt
-From: 26 December 2025 - To: 26 December 2026
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-912%20hrs%2040%20mins-blue?style=flat)
 
-Total Time: 1,132 hrs 49 mins
+![Profile Views](http://img.shields.io/badge/Profile%20Views-5-blue?style=flat)
 
-C#                                 245 hrs 42 mins       🟩🟩🟩🟩🟩🟨⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜   21.69 %
-C++                                170 hrs 44 mins       🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜   15.07 %
-Python                             166 hrs 52 mins       🟩🟩🟩🟨⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜   14.73 %
-Markdown                           161 hrs 38 mins       🟩🟩🟩🟨⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜   14.27 %
-Other                              81 hrs 56 mins        🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜   07.23 %
+**🐱 My GitHub Data** 
+
+> 📦 1.1 MB Used in GitHub's Storage 
+ > 
+> 🏆 1,368 Contributions in the Year 2026
+ > 
+> 💼 Opted to Hire
+ > 
+> 📜 154 Public Repositories 
+ > 
+> 🔑 64 Private Repositories 
+ > 
+**I'm a Night 🦉** 
+
+```text
+🌞 Morning                987 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.73 % 
+🌆 Daytime                3577 commits        ██████████░░░░░░░░░░░░░░░   38.90 % 
+🌃 Evening                3385 commits        █████████░░░░░░░░░░░░░░░░   36.81 % 
+🌙 Night                  1247 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.56 % 
+```
+📅 **I'm Most Productive on Thursday** 
+
+```text
+Monday                   1173 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.76 % 
+Tuesday                  1376 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.96 % 
+Wednesday                1125 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.23 % 
+Thursday                 1624 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.66 % 
+Friday                   1290 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.03 % 
+Saturday                 1297 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.10 % 
+Sunday                   1311 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.26 % 
 ```
 
+
+📊 **This Week I Spent My Time On** 
+
+```text
+🕑︎ Time Zone: Asia/Shanghai
+
+💬 Programming Languages: 
+Other                    1 hr 32 mins        ██████████████░░░░░░░░░░░   56.99 % 
+C#                       33 mins             █████░░░░░░░░░░░░░░░░░░░░   20.37 % 
+Python                   16 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.47 % 
+XML                      10 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.40 % 
+PowerShell               8 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.35 % 
+
+🔥 Editors: 
+VS Code                  1 hr 59 mins        ██████████████████░░░░░░░   73.88 % 
+OpenCode                 27 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.72 % 
+Copilot CLI              15 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.40 % 
+
+🐱‍💻 Projects: 
+BEIM.LogHelperQ          53 mins             ████████░░░░░░░░░░░░░░░░░   33.07 % 
+BEIM.SwissKnife          31 mins             █████░░░░░░░░░░░░░░░░░░░░   19.35 % 
+BEIM.UIMain              25 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.67 % 
+BEIM.PLC.Simulator       22 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.68 % 
+konghaomin               10 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.70 % 
+
+💻 Operating System: 
+Windows                  2 hrs 14 mins       █████████████████████░░░░   82.92 % 
+Linux                    27 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.08 % 
+```
+
+🤖 **AI Coding This Week** 
+
+```text
+⏱ AI Coding Time: 1 hr 53 mins (69.87%)
+
+✍️ 2 lines written by AI, 22 lines written by hand (8.33% AI-written)
+
+🔤 3,295,734 Input Tokens, 159,790 Output Tokens
+
+💵 $268.00 Estimated AI Cost This Week
+
+🧠 7 AI Sessions, 23 AI Prompts
+
+M                        2 lines             █████████████████████████   100.00 % 
+Opencode-Cli             0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Vscode                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Copilot                  0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Github-Copilot-Cli       0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+
+🔎 AI Coding Insights:
+🧑‍💻 Mostly Hands-On — 8.33% of written lines came from AI
+📝 Concise Prompter — average 153 characters per prompt
+🔁 Iterative Prompter — average 3 prompts per session
+🔍 Hands-On Reviewer — 96.83% of changed lines were hand-edited
+```
+
+**I Mostly Code in Python** 
+
+```text
+Python                   54 repos            ██████████░░░░░░░░░░░░░░░   41.54 % 
+C++                      16 repos            ███░░░░░░░░░░░░░░░░░░░░░░   12.31 % 
+C#                       12 repos            ██░░░░░░░░░░░░░░░░░░░░░░░   09.23 % 
+Rust                     6 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   04.62 % 
+TypeScript               6 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   04.62 % 
+```
+
+
+
+
+ Last Updated on 27/12/2026 01:52:05 UTC
 <!--END_SECTION:waka-->
 
 ## 📊 年度语言分布
